@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up CMake
+        uses: actions/setup-cmake@v5
+        with:
+          cmake-version: '3.25'
+
+      - name: Configure
+        run: cmake -B build -S .
+
+      - name: Build
+        run: cmake --build build
+
+      - name: Run executable
+        run: ./build/duka
+
+      - name: Lint with cpplint
+        run: |
+          cpplint --filter=-legal/license src/main.c include/duka.h
