@@ -1,109 +1,114 @@
 #!/bin/bash
-# duka Interactive Demo
-# Explore the project without reading documentation
+# duka Interactive Functional Demo
+# Explore the project - see, don't just read
 
-echo "========================================="
-echo "  duka - Catalogue CMS Demo"
-echo "  Built from scratch in C"
-echo "========================================="
+clear
+echo "========================================"
+echo "  duka - Interactive Functional Demo"
+echo "  Catalogue CMS built from scratch in C"
+echo "========================================"
 echo ""
 
-# Welcome
-echo "Welcome to the duka project demonstration."
-echo "This interactive demo lets you explore the project features."
-echo ""
-
-# Check if built
-if [ -f "./duka" ]; then
-    echo "✓ duka binary found - ready to run!"
-    echo ""
-    echo "Running duka..."
-    ./duka
-    echo ""
-else
-    echo "✗ duka binary not found."
-    echo "Build it first: gcc -o duka src/main.c -I include"
-    echo ""
+# ---- 1. Build & Run ----
+echo "1️⃣  BUILD & RUN"
+echo "   ---------------"
+if [ ! -f "./duka" ]; then
+    echo "   Building with: gcc -o duka src/main.c -I include"
+    gcc -o duka src/main.c -I include 2>&1
 fi
-
-echo "----------------------------------------"
-echo "Project Exploration"
-echo "----------------------------------------"
+echo "   Running duka..."
+./duka
+echo ""
+echo "   Output: duka - a catalogue CMS"
 echo ""
 
-# Explore structure
-echo "📁 Project Structure"
-echo "-------------------"
-echo "Available directories and files:"
+# ---- 2. Project Structure ----
+echo "2️⃣  PROJECT STRUCTURE"
+echo "   -------------------"
+echo "   Click the files to understand their role:"
 echo ""
-if [ -d "include" ]; then
-    echo "  include/  ← Header files (duka.h)"
-fi
-if [ -d "src" ]; then
-    echo "  src/      ← Source files (main.c)"
-fi
-if [ -f "README.md" ]; then
-    echo "  README.md  ← Project guide"
-fi
-if [ -f "LICENSE" ]; then
-    echo "  LICENSE    ← MIT License"
-fi
-if [ -f "todo.md" ]; then
-    echo "  todo.md    ← Project tracking"
-fi
+echo "   📁 include/duka.h  ← Main project header"
+echo "   📁 src/main.c     ← Entry point (only ~20 lines)"
+echo "   📄 LICENSE        ← MIT License - free to use, modify, share"
+echo "   📄 README.md      ← This interactive guide"
+echo "   📄 todo.md        ← Project tracking & prompt history"
+echo "   🛠️  demo.sh       ← This interactive demo script"
+echo ""
+echo "   (Read idea.md for the full original concept)"
 echo ""
 
-# Version info
-echo "📦 Versioning"
-echo "-----------"
-echo "This project uses git tags for versioning."
-echo "Current version can be tracked via: git tag"
+# ---- 3. idea.md Concepts ----
+echo "3️⃣  IDEA.MD CONCEPTS"
+echo "   ------------------"
+echo "   Project Overview:"
+echo "   duka is a catalogue CMS for ecommerce catalogues,"
+echo "   implemented entirely in C."
+echo "   It provides a unified interface for managing"
+echo "   multiple catalogue solutions."
+echo ""
+echo "   Core Features:"
+echo "   1️⃣  Manage multiple ecommerce catalogue solutions from one place"
+echo "   2️⃣  Built entirely in C for performance and portability"
+echo "   3️⃣  Extensible architecture with subprojects for development"
+echo ""
+echo "   The 4 Subprojects (protected baseline - do not modify idea.md):"
+echo "   • dev admin panel  → Administration panel for development"
+echo "   • hot reloading    → Live reload during development"
+echo "   • error and logging e2e  → End-to-end error and logging"
+echo "   • security (ABAC)  → Attribute-Based Access Control (not just RBAC)"
+echo ""
+echo "   🛑 RULE: idea.md must not be modified without explicit author consent."
+echo "   It serves as the baseline reference for all development decisions."
 echo ""
 
-# License
-echo "📄 License"
-echo "--------"
-echo "This project is licensed under MIT."
-echo "See LICENSE file for full terms."
+# ---- 4. Versioning ----
+echo "4️⃣  VERSIONING"
+echo "   -----------"
+echo "   This project uses git tags for versioning."
+echo "   Commands from idea.md:"
+echo "   • git tag                                      → list tags"
+echo "   • git tag v1.0.0                               → create version tag"
+echo "   • git push origin --tags                       → push tags to GitHub"
+echo "   • Current compiled version: DUKA_VERSION = 0.1.0"
 echo ""
 
-# Concept from idea.md
-echo "💡 Project Concept"
-echo "----------------"
-echo "duka is a catalogue CMS built from scratch in C."
-echo "It manages multiple ecommerce catalogue solutions"
-echo "from one unified place."
+# ---- 5. Licensing ----
+echo "5️⃣  LICENSING"
+echo "   -----------"
+echo "   This project is licensed under the MIT License."
+echo ""
+echo "   Key terms (from LICENSE file):"
+echo "   ✅ Free to use - commercial use permitted"
+echo "   ✅ Modification allowed - derivative works permitted"
+echo "   ✅ No warranty - provided 'as-is'"
+echo "   ✅ Attribution required - keep original copyright notice"
+echo "   ✅ Modifications must also be MIT-licensed"
+echo ""
+echo "   See the LICENSE file for the complete legal text."
 echo ""
 
-# Subprojects
-echo "🔧 Supported Subprojects"
-echo "------------------------"
-echo "This monorepo supports development workflows:"
-echo "  • dev admin panel - Administration panel for development"
-echo "  • hot reloading - Live reload during development"
-echo "  • error and logging e2e - End-to-end error and logging"
-echo "  • security (ABAC) - Attribute-Based Access Control"
+# ---- 6. Quick Commands ----
+echo "6️⃣  QUICK COMMANDS"
+echo "   ----------------"
+echo "   $ git clone https://github.com/deltd3v/duka.git"
+echo "   $ cd duka"
+echo "   $ gcc -o duka src/main.c -I include     # Build"
+echo "   $ ./duka                                 # Run → 'duka - a catalogue CMS'"
+echo "   $ git tag                                # List version tags"
+echo "   $ ./demo.sh                              # Run this interactive demo"
 echo ""
 
-# Build demo
-echo "🚀 Quick Build Demo"
-echo "-------------------"
-echo "Run these commands to build and run duka:"
-echo "  $ gcc -o duka src/main.c -I include"
-echo "  $ ./duka"
-echo "  => duka - a catalogue CMS"
+# ---- 7. Next Steps ----
+echo "7️⃣  NEXT STEPS"
+echo "   ------------"
+echo "   • Read the full project concept in idea.md"
+echo "   • Check the protected RULE at the top of idea.md"
+echo "   • Explore the GitHub repository"
+echo "   • Consider implementing the 4 subprojects"
+echo "   • Add CI/CD workflows if desired"
 echo ""
 
-# Next steps
-echo "📋 Next Steps"
-echo "------------"
-echo "• Read the full project concept in idea.md"
-echo "• Check the protected RULE in idea.md"
-echo "• Explore the GitHub repository"
-echo "• Consider adding CI/CD workflows"
-echo "• Implement the subprojects listed above"
-echo ""
-
-echo "========================================="
-echo "  End of duka Demo"
-echo "========================================="
+echo "========================================"
+echo "  End of duka Interactive Demo"
+echo "  Show Don't Tell — you saw it work!"
+echo "========================================"

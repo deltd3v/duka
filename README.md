@@ -78,22 +78,22 @@ It provides a unified interface for managing multiple catalogue solutions.
 
 ---
 
-## :hammer_and_wrench: Quick Start
-
-```bash
-# Build
-gcc -o duka src/main.c -I include
-
-# Run
-./duka
-# => "duka - a catalogue CMS"
-```
-
 ## :runner: Interactive Demo
+
+Run the full interactive demo:
 
 ```bash
 ./demo.sh
 ```
+
+It walks you through:
+1. Building & running duka
+2. Project structure exploration
+3. idea.md concepts (features, subprojects, the protective RULE)
+4. Versioning with git tags
+5. MIT License terms
+6. Quick command reference
+7. Next steps for development
 
 ---
 
