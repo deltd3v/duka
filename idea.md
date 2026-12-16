@@ -1,5 +1,7 @@
 # duka
 
+> **RULE**: This file (idea.md) must not be modified without explicit author consent. It contains the original project concept and serves as the baseline reference for all development decisions. Do not change this file.
+
 A catalogue CMS built from scratch in C, capable of managing multiple ecommerce catalogue solutions from one place.
 
 ## Overview
