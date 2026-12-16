@@ -1,6 +1,0 @@
-#ifndef DUKA_VERSION_H
-#define DUKA_VERSION_H
-
-#define DUKA_VERSION "@PROJECT_VERSION@"
-
-#endif /* DUKA_VERSION_H */
