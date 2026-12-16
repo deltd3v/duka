@@ -56,3 +56,19 @@ Initial prompt: "using only C can u implement readme. turn this into a github re
 - `LICENSE` - MIT license
 - `.gitignore` - Excludes `duka` binary
 - `todo.md` - This tracking file
+
+---
+
+## Easy Todos: idea.md Focus
+
+*Focus on idea only - other prompts set aside for now*
+
+- [ ] Review the **RULE** at top of idea.md: "must not be modified without explicit author consent" - understand its purpose and scope
+- [ ] Verify idea.md **project concept** matches: "duka - a catalogue CMS built from scratch in C, capable of managing multiple ecommerce catalogue solutions from one place"
+- [ ] Check idea.md **features section** - confirm the 3 features listed (manage multiple solutions, built in C, extensible architecture with subprojects)
+- [ ] Review idea.md **project structure** - 4 main sections: include/, src/, .github/workflows/, CMakeLists.txt
+- [ ] Understand the **4 subprojects** listed: dev admin panel, hot reloading, error and logging e2e, security (ABAC)
+- [ ] Confirm **build methods** documented: CMake (`mkdir build && cd build && cmake .. && make`) and manual (`gcc -o duka src/main.c -I include`)
+- [ ] Verify **versioning** method: git tags (`git tag v1.0.0`, `git push origin --tags`)
+- [ ] Check **license** noted: MIT
+- [ ] Ensure idea.md is **not modified** per the rule at its top - treat as protected baseline reference
